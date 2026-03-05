@@ -1,0 +1,422 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.34,0:00:21.19,Default,,0,0,0,,Not a monkey!
+Dialogue: 0,0:00:28.83,0:00:29.28,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:56.15,0:00:57.34,Default,,0,0,0,,Bejappers!
+Dialogue: 0,0:00:58.23,0:01:00.86,Default,,0,0,0,,We join our heroes in\Nthe midst of an exciting...
+Dialogue: 0,0:01:02.24,0:01:03.11,Default,,0,0,0,,... ooh...
+Dialogue: 0,0:01:03.24,0:01:06.74,Default,,0,0,0,,... a... um... spine tingling...
+Dialogue: 0,0:01:07.50,0:01:08.45,Default,,0,0,0,,... in the midst of a...
+Dialogue: 0,0:01:09.14,0:01:09.85,Default,,0,0,0,,Oh, I give up!
+Dialogue: 0,0:01:10.05,0:01:11.75,Default,,0,0,0,,There's no way to make\Nthis sound interesting!
+Dialogue: 0,0:01:11.83,0:01:14.33,Default,,0,0,0,,Our heroes are as bored\Nas a supermodel in a library!
+Dialogue: 0,0:01:14.41,0:01:17.77,Default,,0,0,0,,If they were any more motionless they'd\N be violating the laws of physics!
+Dialogue: 0,0:01:17.85,0:01:18.43,Default,,0,0,0,,Criminy!
+Dialogue: 0,0:01:18.56,0:01:20.78,Default,,0,0,0,,Criminy, I say!\NCriminy!
+Dialogue: 0,0:01:22.26,0:01:23.67,Default,,0,0,0,,Anyway, so then Dave comes in.
+Dialogue: 0,0:01:24.41,0:01:26.48,Default,,0,0,0,,I wrote a song!
+Dialogue: 0,0:01:30.66,0:01:33.27,Default,,0,0,0,,Gee, they're just as excited as I was.
+Dialogue: 0,0:01:33.42,0:01:35.88,Default,,0,0,0,,It's a little ditty\Nabout my friend the donkey!
+Dialogue: 0,0:01:43.68,0:01:44.42,Default,,0,0,0,,Oh!
+Dialogue: 0,0:01:44.51,0:01:45.69,Default,,0,0,0,,Garbagio!
+Dialogue: 0,0:01:45.86,0:01:48.44,Default,,0,0,0,,It wouldn't be so pig-lickin'\Nlousy if it was more like:
+Dialogue: 0,0:02:04.51,0:02:06.33,Default,,0,0,0,,Wow, it's a whole new kinda music!
+Dialogue: 0,0:02:06.53,0:02:07.99,Default,,0,0,0,,I'm gonna call it "rock 'n' roll"
+Dialogue: 0,0:02:08.16,0:02:10.72,Default,,0,0,0,,'cause it was like being hit by\N a rock and I'm hungry for a roll.
+Dialogue: 0,0:02:10.86,0:02:12.48,Default,,0,0,0,,Since when do you play the lute?
+Dialogue: 0,0:02:12.56,0:02:13.72,Default,,0,0,0,,It's a long story.
+Dialogue: 0,0:02:13.88,0:02:15.16,Default,,0,0,0,,See, there was this bug.
+Dialogue: 0,0:02:15.80,0:02:18.37,Default,,0,0,0,,Spare my life and I will\Nteach you to play the lute!
+Dialogue: 0,0:02:18.45,0:02:20.38,Default,,0,0,0,,And then he taught me to play the lute.
+Dialogue: 0,0:02:21.73,0:02:24.03,Default,,0,0,0,,Huh, I guess it's not\Nsuch a long story after all.
+Dialogue: 0,0:02:25.23,0:02:27.48,Default,,0,0,0,,Hey, you guys wanna start a band\Nand get really rich and famous?
+Dialogue: 0,0:02:27.55,0:02:30.72,Default,,0,0,0,,Yay! We can call ourselves\Nthe Barbarian Six!
+Dialogue: 0,0:02:32.39,0:02:33.28,Default,,0,0,0,,Plus donkey.
+Dialogue: 0,0:02:33.37,0:02:36.25,Default,,0,0,0,,I'm sure we can come up\Nwith a better name than that!
+Dialogue: 0,0:02:58.66,0:02:59.75,Default,,0,0,0,,We are...
+Dialogue: 0,0:02:59.89,0:03:03.16,Default,,0,0,0,,The Barbarian Six Plus Donkey!
+Dialogue: 0,0:03:08.44,0:03:11.11,Default,,0,0,0,,Whoo! We kicked it out there!
+Dialogue: 0,0:03:11.18,0:03:13.84,Default,,0,0,0,,I liked my song when it was just\N a little tune about my donkey pal.
+Dialogue: 0,0:03:13.93,0:03:14.83,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:15.13,0:03:17.35,Default,,0,0,0,,Uh, here's your share\Nof the box office, guys.
+Dialogue: 0,0:03:19.16,0:03:20.52,Default,,0,0,0,,Money!
+Dialogue: 0,0:03:20.85,0:03:24.55,Default,,0,0,0,,Yes, the money pours in\Nas The Barbarian Six Plus Donkey
+Dialogue: 0,0:03:24.71,0:03:28.00,Default,,0,0,0,,swiftly become the richest and most\Nfamous musicians in the world.
+Dialogue: 0,0:03:38.94,0:03:42.14,Default,,0,0,0,,Are there seriously people\Nout there who think Faffy is a hunk?
+Dialogue: 0,0:03:47.26,0:03:48.14,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:03:48.28,0:03:49.53,Default,,0,0,0,,You need to come out of there now.
+Dialogue: 0,0:03:49.61,0:03:52.05,Default,,0,0,0,,Just five more minutes, please?
+Dialogue: 0,0:03:52.28,0:03:53.71,Default,,0,0,0,,Hurry up! It's my turn!
+Dialogue: 0,0:03:53.79,0:03:57.44,Default,,0,0,0,,Fang, you know you can't go in the gold\Nfor at least a half hour after eating.
+Dialogue: 0,0:03:57.52,0:03:59.03,Default,,0,0,0,,How did you all get so greedy?
+Dialogue: 0,0:03:59.22,0:04:00.70,Default,,0,0,0,,If all this money isn't enough for you,
+Dialogue: 0,0:04:00.77,0:04:02.89,Default,,0,0,0,,what makes you think more money will be?
+Dialogue: 0,0:04:03.19,0:04:05.25,Default,,0,0,0,,Well, there's only one\Nway to find out for sure.
+Dialogue: 0,0:04:05.68,0:04:07.24,Default,,0,0,0,,Get more money!
+Dialogue: 0,0:04:07.31,0:04:08.41,Default,,0,0,0,,Need more money?
+Dialogue: 0,0:04:08.79,0:04:09.74,Default,,0,0,0,,I can help!
+Dialogue: 0,0:04:09.88,0:04:10.24,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:04:10.32,0:04:12.07,Default,,0,0,0,,I am... The Dark Lord,
+Dialogue: 0,0:04:12.15,0:04:15.26,Default,,0,0,0,,Chuckles the Silly Music Producer!
+Dialogue: 0,0:04:16.97,0:04:19.18,Default,,0,0,0,,That guy seems vaguely familiar.
+Dialogue: 0,0:04:19.26,0:04:22.32,Default,,0,0,0,,Of course I do,\NI'm the world's greatest music producer!
+Dialogue: 0,0:04:22.46,0:04:25.44,Default,,0,0,0,,I'm gonna help you make\Nenormous piles of money...
+Dialogue: 0,0:04:25.70,0:04:27.87,Default,,0,0,0,,and then I will destroy you all!
+Dialogue: 0,0:04:29.92,0:04:31.53,Default,,0,0,0,,Did he say "destroy you all?"
+Dialogue: 0,0:04:31.66,0:04:33.54,Default,,0,0,0,,I don't know.\NAfter "piles of money"
+Dialogue: 0,0:04:33.62,0:04:35.75,Default,,0,0,0,,I just heard "blah,\Nblah, blah, blah, blah."
+Dialogue: 0,0:04:35.83,0:04:36.73,Default,,0,0,0,,- Me too.\N- Yeah.
+Dialogue: 0,0:04:36.81,0:04:37.90,Default,,0,0,0,,Yep.
+Dialogue: 0,0:04:38.22,0:04:40.49,Default,,0,0,0,,Our heroes enter the recording studio
+Dialogue: 0,0:04:40.65,0:04:43.55,Default,,0,0,0,,to begin work with Chuckles\Nthe Silly Music Producer.
+Dialogue: 0,0:04:44.03,0:04:45.18,Default,,0,0,0,,And... take one.
+Dialogue: 0,0:04:45.31,0:04:48.69,Default,,0,0,0,,Here's a little song I like to call...\N "Pancake Party."
+Dialogue: 0,0:05:01.65,0:05:02.92,Default,,0,0,0,,Let me show ya how it's done.
+Dialogue: 0,0:05:13.46,0:05:14.83,Default,,0,0,0,,That kid's a genius!
+Dialogue: 0,0:05:14.91,0:05:16.26,Default,,0,0,0,,A geni-us!
+Dialogue: 0,0:05:16.34,0:05:17.70,Default,,0,0,0,,Genie... us?
+Dialogue: 0,0:05:17.78,0:05:19.61,Default,,0,0,0,,Does that mean I can grant three wishes?
+Dialogue: 0,0:05:19.69,0:05:22.82,Default,,0,0,0,,My first wish is for\Na magic flying coconut
+Dialogue: 0,0:05:22.89,0:05:26.41,Default,,0,0,0,,that'll take me all around the world!
+Dialogue: 0,0:05:27.39,0:05:28.74,Default,,0,0,0,,Can I get a playback on that?
+Dialogue: 0,0:05:28.90,0:05:29.75,Default,,0,0,0,,Playback.
+Dialogue: 0,0:05:32.53,0:05:33.73,Default,,0,0,0,,Pancakes! Pancakes!
+Dialogue: 0,0:05:33.81,0:05:34.60,Default,,0,0,0,,Waah!
+Dialogue: 0,0:05:34.68,0:05:38.39,Default,,0,0,0,,Soon, they have recorded\Ntheir masterpiece, "Pancake Party!"
+Dialogue: 0,0:05:38.51,0:05:39.70,Default,,0,0,0,,Great work, everyone!
+Dialogue: 0,0:05:39.84,0:05:41.32,Default,,0,0,0,,Goodnight. 'Bye.
+Dialogue: 0,0:05:41.41,0:05:43.67,Default,,0,0,0,,See ya! Okay. 'Bye-bye. 'Bye.
+Dialogue: 0,0:05:44.49,0:05:50.41,Default,,0,0,0,,Now to record my little addition to\Ntheir song! Oh, I am so fiendish!
+Dialogue: 0,0:05:50.58,0:05:54.02,Default,,0,0,0,,Destroy the Barbarian Six Plus Donkey.
+Dialogue: 0,0:05:54.87,0:05:56.45,Default,,0,0,0,,And now the magic word...
+Dialogue: 0,0:05:57.48,0:05:58.90,Default,,0,0,0,,Puh-myor-ik!\NPlayback!
+Dialogue: 0,0:05:59.68,0:06:02.00,Default,,0,0,0,,Destroy The Barbarian Six Plus Donkey...
+Dialogue: 0,0:06:02.17,0:06:04.33,Default,,0,0,0,,puh-myor-ik!
+Dialogue: 0,0:06:04.83,0:06:07.96,Default,,0,0,0,,And I just reverse the recording.
+Dialogue: 0,0:06:08.23,0:06:08.76,Default,,0,0,0,,Playback!
+Dialogue: 0,0:06:08.94,0:06:11.39,Default,,0,0,0,,!ki-ROYM-hup ...meht yortsed\N...meht yortsed ...
+Dialogue: 0,0:06:11.53,0:06:13.41,Default,,0,0,0,,yeknoD sulP xiS nairabraB eht yortseD.
+Dialogue: 0,0:06:13.70,0:06:15.49,Default,,0,0,0,,When people hear this hidden message,
+Dialogue: 0,0:06:15.64,0:06:19.49,Default,,0,0,0,,they will be magically\Ncompelled to destroy, destroy,
+Dialogue: 0,0:06:19.69,0:06:22.04,Default,,0,0,0,,destroy those barbarians!
+Dialogue: 0,0:06:22.12,0:06:23.87,Default,,0,0,0,,Whom I dislike immensely.
+Dialogue: 0,0:06:27.41,0:06:28.73,Default,,0,0,0,,... stitch in my side.
+Dialogue: 0,0:06:28.81,0:06:31.44,Default,,0,0,0,,"Pancake Party" is\Nimmediately a tremendous hit,
+Dialogue: 0,0:06:31.52,0:06:34.01,Default,,0,0,0,,and is distributed all around the world.
+Dialogue: 0,0:06:36.28,0:06:40.55,Default,,0,0,0,,I have purchased the latest song\Nfrom the Barbarian Six Plus Donkey!
+Dialogue: 0,0:06:40.63,0:06:43.03,Default,,0,0,0,,Oh, Sven! Let us listen!
+Dialogue: 0,0:06:50.06,0:06:51.73,Default,,0,0,0,,The song quickly sells out,
+Dialogue: 0,0:06:51.93,0:06:56.96,Default,,0,0,0,,and unscrupulous merchants bring\N out bootleg copies, recorded on...
+Dialogue: 0,0:06:57.17,0:06:58.15,Default,,0,0,0,,... cockatoos...
+Dialogue: 0,0:06:58.29,0:06:59.50,Default,,0,0,0,,... and rugby players.
+Dialogue: 0,0:07:04.80,0:07:08.45,Default,,0,0,0,,Everywhere, Chuckles' hidden\Nmessage works its evil magic.
+Dialogue: 0,0:07:08.77,0:07:10.94,Default,,0,0,0,,ki-ROYM-hup ...meht\Nyortsed ...meht yortsed
+Dialogue: 0,0:07:11.16,0:07:13.02,Default,,0,0,0,,...yeknoD sulP xiS nairabraB eht yortseD
+Dialogue: 0,0:07:13.37,0:07:17.32,Default,,0,0,0,,Destroy the Barbarian Six Plus Donkey
+Dialogue: 0,0:07:17.54,0:07:19.79,Default,,0,0,0,,... destroy them. Argh!
+Dialogue: 0,0:07:21.81,0:07:25.94,Default,,0,0,0,,Meanwhile, our heroes receive\Ntruly staggering amounts of money.
+Dialogue: 0,0:07:30.97,0:07:32.05,Default,,0,0,0,,Uncle Oswidge...
+Dialogue: 0,0:07:32.24,0:07:34.59,Default,,0,0,0,,when I grow up can I marry our money?
+Dialogue: 0,0:07:34.67,0:07:36.02,Default,,0,0,0,,Sure thing, sweetie.
+Dialogue: 0,0:07:36.92,0:07:38.33,Default,,0,0,0,,Foolish barbarians!
+Dialogue: 0,0:07:38.49,0:07:43.16,Default,,0,0,0,,How will you enjoy your riches\Nwhen you have been destroyed?
+Dialogue: 0,0:07:46.82,0:07:49.02,Default,,0,0,0,,I didn't know you had magic powers.
+Dialogue: 0,0:07:49.15,0:07:49.74,Default,,0,0,0,,I am...
+Dialogue: 0,0:07:50.00,0:07:52.64,Default,,0,0,0,,... The Dark Lord Chuckles the Silly Piggy!
+Dialogue: 0,0:07:53.61,0:07:56.80,Default,,0,0,0,,Owie, ow... I forgot I\Nreally grew that moustache.
+Dialogue: 0,0:07:57.11,0:08:01.42,Default,,0,0,0,,I have used your music to magically\N turn your own fans against you!
+Dialogue: 0,0:08:01.75,0:08:03.31,Default,,0,0,0,,Destroy them...
+Dialogue: 0,0:08:03.47,0:08:04.75,Default,,0,0,0,,Destroy them...
+Dialogue: 0,0:08:04.97,0:08:05.88,Default,,0,0,0,,Destroy them...
+Dialogue: 0,0:08:07.42,0:08:08.68,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:08.92,0:08:10.54,Default,,0,0,0,,We can beat 'em, Dave!
+Dialogue: 0,0:08:10.62,0:08:11.96,Default,,0,0,0,,I'll take the one on the left.
+Dialogue: 0,0:08:12.09,0:08:14.01,Default,,0,0,0,,You take the four hundred\Nthousand on the right.
+Dialogue: 0,0:08:14.08,0:08:15.02,Default,,0,0,0,,We can't fight them.
+Dialogue: 0,0:08:15.17,0:08:16.94,Default,,0,0,0,,There's only one thing\Nthat can save us now.
+Dialogue: 0,0:08:17.01,0:08:17.69,Default,,0,0,0,,Diplomacy?
+Dialogue: 0,0:08:17.83,0:08:18.37,Default,,0,0,0,,Cupcakes?
+Dialogue: 0,0:08:18.45,0:08:20.01,Default,,0,0,0,,Magic rump gremlins?
+Dialogue: 0,0:08:20.36,0:08:21.58,Default,,0,0,0,,Rock 'n' Roll.
+Dialogue: 0,0:08:22.34,0:08:25.59,Default,,0,0,0,,Thus, our heroes play an\Nimpromptu free show they call...
+Dialogue: 0,0:08:25.86,0:08:28.72,Default,,0,0,0,,"The Concert to Save our Own Keisters."
+Dialogue: 0,0:08:30.56,0:08:33.38,Default,,0,0,0,,A, one, uh, two, a, one, two, three, four!
+Dialogue: 0,0:08:42.53,0:08:45.33,Default,,0,0,0,,Waah!
+Dialogue: 0,0:08:46.39,0:08:47.83,Default,,0,0,0,,destroy them...
+Dialogue: 0,0:08:48.06,0:08:49.01,Default,,0,0,0,,It's not working!
+Dialogue: 0,0:08:49.09,0:08:50.16,Default,,0,0,0,,Of course not!
+Dialogue: 0,0:08:50.36,0:08:53.06,Default,,0,0,0,,Your aggressive "rock 'n'\Nroll" music can't calm them.
+Dialogue: 0,0:08:53.18,0:08:55.10,Default,,0,0,0,,They need a sensitive ballad!
+Dialogue: 0,0:08:55.30,0:08:56.69,Default,,0,0,0,,... destroy them... destroy them...
+Dialogue: 0,0:09:21.47,0:09:25.42,Default,,0,0,0,,That was the most beautiful\Nthing I've ever heard.
+Dialogue: 0,0:09:26.52,0:09:27.10,Default,,0,0,0,,Anyway...
+Dialogue: 0,0:09:27.19,0:09:30.26,Default,,0,0,0,,Destroy them... destroy them...
+Dialogue: 0,0:09:30.38,0:09:32.27,Default,,0,0,0,,Your plan didn't work!
+Dialogue: 0,0:09:32.34,0:09:34.40,Default,,0,0,0,,Neener-neener-neener!
+Dialogue: 0,0:09:34.98,0:09:35.83,Default,,0,0,0,,destroy them...
+Dialogue: 0,0:09:35.90,0:09:37.73,Default,,0,0,0,,I'm still wearing that stupid toupee,\Naren't I?
+Dialogue: 0,0:09:37.81,0:09:39.91,Default,,0,0,0,,Yes, the angry mob closes in...
+Dialogue: 0,0:09:39.99,0:09:42.83,Default,,0,0,0,,... and our heroes seem doomed. Until...
+Dialogue: 0,0:09:43.01,0:09:44.68,Default,,0,0,0,,Dave gets an idea!
+Dialogue: 0,0:09:44.80,0:09:47.64,Default,,0,0,0,,You know, sauerkraut and corned\Nbeef would make a good sandwich.
+Dialogue: 0,0:09:47.92,0:09:51.16,Default,,0,0,0,,Um... and then he gets\Na 'not-useless' idea.
+Dialogue: 0,0:09:51.32,0:09:53.14,Default,,0,0,0,,Wait! Greed got us into this fix...
+Dialogue: 0,0:09:53.27,0:09:54.78,Default,,0,0,0,,maybe greed can get us out!
+Dialogue: 0,0:09:55.46,0:09:57.22,Default,,0,0,0,,Who wants money?
+Dialogue: 0,0:10:00.21,0:10:01.55,Default,,0,0,0,,We love Dave!
+Dialogue: 0,0:10:01.70,0:10:02.94,Default,,0,0,0,,We love Dave!
+Dialogue: 0,0:10:03.13,0:10:04.45,Default,,0,0,0,,We love Dave!
+Dialogue: 0,0:10:04.54,0:10:06.50,Default,,0,0,0,,Curse you, Dave the Barbarian!
+Dialogue: 0,0:10:06.68,0:10:08.78,Default,,0,0,0,,The power of my Mystic Amulet will...
+Dialogue: 0,0:10:09.03,0:10:10.09,Default,,0,0,0,,Hey, everybody!
+Dialogue: 0,0:10:10.17,0:10:12.11,Default,,0,0,0,,There's money inside this pig!
+Dialogue: 0,0:10:13.96,0:10:15.57,Default,,0,0,0,,Ow, ow, ow! Ooh, that tickles!
+Dialogue: 0,0:10:15.65,0:10:16.99,Default,,0,0,0,,So... what do we do now?
+Dialogue: 0,0:10:17.08,0:10:17.86,Default,,0,0,0,,Are you kidding?
+Dialogue: 0,0:10:18.01,0:10:21.72,Default,,0,0,0,,We... rock 'n' roll! And take it, Donkey!
+Dialogue: 0,0:10:23.27,0:10:24.35,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:11:04.16,0:11:05.22,Default,,0,0,0,,Bejabbers!
+Dialogue: 0,0:11:07.72,0:11:10.46,Default,,0,0,0,,Far away, in a hostile land,
+Dialogue: 0,0:11:10.75,0:11:13.64,Default,,0,0,0,,the mighty Oswidge is on a perilous quest!
+Dialogue: 0,0:11:13.98,0:11:17.96,Default,,0,0,0,,Lo, though the dread forces\Nof evil rise up against him,
+Dialogue: 0,0:11:18.19,0:11:19.87,Default,,0,0,0,,he does not falter!
+Dialogue: 0,0:11:21.29,0:11:24.59,Default,,0,0,0,,Nothing may stand\Nbetween him and his goal...
+Dialogue: 0,0:11:25.70,0:11:29.09,Default,,0,0,0,,...the Magic Stones of Quong-Var!
+Dialogue: 0,0:11:30.17,0:11:32.45,Default,,0,0,0,,With these, he can connect to...
+Dialogue: 0,0:11:35.66,0:11:38.93,Default,,0,0,0,,... The Worldwide Spiderweb!
+Dialogue: 0,0:11:39.41,0:11:40.41,Default,,0,0,0,,Uh, let's see...
+Dialogue: 0,0:11:40.48,0:11:42.11,Default,,0,0,0,,a four letter word\Nfor something that lives...
+Dialogue: 0,0:11:42.19,0:11:45.44,Default,,0,0,0,,... underwater 'F', blank, 'S', 'H'
+Dialogue: 0,0:11:46.44,0:11:47.45,Default,,0,0,0,,'Fish!'
+Dialogue: 0,0:11:47.53,0:11:48.55,Default,,0,0,0,,Yes, of course.
+Dialogue: 0,0:11:48.67,0:11:51.06,Default,,0,0,0,,I don't know why I thought\Nit was 'bandicoot.'
+Dialogue: 0,0:11:51.29,0:11:52.49,Default,,0,0,0,,Having completed his quest,
+Dialogue: 0,0:11:52.62,0:11:55.50,Default,,0,0,0,,Oswidge promptly loses interest\Nin the World Wide Spiderweb.
+Dialogue: 0,0:11:55.84,0:11:58.63,Default,,0,0,0,,But the rest of the family\Ndiscover its other uses...
+Dialogue: 0,0:11:59.13,0:12:00.30,Default,,0,0,0,,Dear Mom and Dad...
+Dialogue: 0,0:12:00.38,0:12:03.56,Default,,0,0,0,,... sorry to hear that you were captured\N by the fearsome Black Sea Pirates.
+Dialogue: 0,0:12:03.78,0:12:06.59,Default,,0,0,0,,Here are some new pics of Faffy\Nto cheer you up on the prison ship!
+Dialogue: 0,0:12:09.89,0:12:11.71,Default,,0,0,0,,Isn't he cute
+Dialogue: 0,0:12:12.90,0:12:15.91,Default,,0,0,0,,Next, I'll send my hilarious\Njoke of the day to everyone I know!
+Dialogue: 0,0:12:15.99,0:12:17.77,Default,,0,0,0,,Nobody likes that, David.
+Dialogue: 0,0:12:17.94,0:12:19.82,Default,,0,0,0,,Don't be silly, of course they do!
+Dialogue: 0,0:12:20.65,0:12:21.49,Default,,0,0,0,,Ih!
+Dialogue: 0,0:12:27.46,0:12:30.79,Default,,0,0,0,,Ugh! No fair, I had another life coming!
+Dialogue: 0,0:12:30.92,0:12:31.70,Default,,0,0,0,,Let's play again!
+Dialogue: 0,0:12:31.78,0:12:35.35,Default,,0,0,0,,And this time you will taste my wrath,\N'Oaknutter-six-seven-eight'!
+Dialogue: 0,0:12:37.91,0:12:40.20,Default,,0,0,0,,Faffy, are you in that\Ndragon chat room again?
+Dialogue: 0,0:12:40.40,0:12:44.55,Default,,0,0,0,,"Squeeeep brang lubble lubble\Nlubble twee blarp wugga wugga thoob."
+Dialogue: 0,0:12:44.74,0:12:46.12,Default,,0,0,0,,That's not how you spell "blarp".
+Dialogue: 0,0:12:46.30,0:12:48.88,Default,,0,0,0,,Yes, these are rather\Ntrivial uses of such
+Dialogue: 0,0:12:48.96,0:12:51.92,Default,,0,0,0,,a wondrous tool as\Nthe World Wide Spiderweb.
+Dialogue: 0,0:12:52.68,0:12:55.01,Default,,0,0,0,,But soon there comes a brilliant mind
+Dialogue: 0,0:12:55.09,0:12:58.78,Default,,0,0,0,,able to discover the\Nweb's true majesty and power!
+Dialogue: 0,0:12:59.01,0:13:01.45,Default,,0,0,0,,Hey! You can shop on this thing!
+Dialogue: 0,0:13:02.30,0:13:05.26,Default,,0,0,0,,Shoes... shoes...
+Dialogue: 0,0:13:07.48,0:13:09.42,Default,,0,0,0,,Candy, you haven't\Neaten or slept in days...
+Dialogue: 0,0:13:09.53,0:13:10.35,Default,,0,0,0,,maybe you should take a break.
+Dialogue: 0,0:13:10.43,0:13:11.86,Default,,0,0,0,,Go away. Shopping.
+Dialogue: 0,0:13:13.85,0:13:15.50,Default,,0,0,0,,New wardrobe.
+Dialogue: 0,0:13:15.59,0:13:17.57,Default,,0,0,0,,Ooh, that bedroom set looks nice.
+Dialogue: 0,0:13:17.71,0:13:19.55,Default,,0,0,0,,Ooh, I've always wanted my own island...
+Dialogue: 0,0:13:19.63,0:13:20.66,Default,,0,0,0,,why not two?
+Dialogue: 0,0:13:20.85,0:13:23.64,Default,,0,0,0,,Soon, Candy's purchases begin to arrive.
+Dialogue: 0,0:13:23.94,0:13:26.05,Default,,0,0,0,,And arrive... and arrive... and arrive.
+Dialogue: 0,0:13:27.14,0:13:31.02,Default,,0,0,0,,Before long, the castle is\Nentirely filled with Candy's purchases.
+Dialogue: 0,0:13:31.17,0:13:33.01,Default,,0,0,0,,I'll take a dozen of these music boxes and
+Dialogue: 0,0:13:33.09,0:13:34.50,Default,,0,0,0,,a hundred of these crystal kitties and...
+Dialogue: 0,0:13:35.06,0:13:38.62,Default,,0,0,0,,... I ... must...have...exfoliating sponges!
+Dialogue: 0,0:13:40.22,0:13:41.58,Default,,0,0,0,,Nice collection you have here.
+Dialogue: 0,0:13:41.66,0:13:42.98,Default,,0,0,0,,But how are you gonna pay for it?
+Dialogue: 0,0:13:43.13,0:13:46.30,Default,,0,0,0,,"Pay?" What means this "pay?"
+Dialogue: 0,0:13:46.46,0:13:47.68,Default,,0,0,0,,You haven't been paying?
+Dialogue: 0,0:13:48.06,0:13:49.72,Default,,0,0,0,,But if you don't pay they send a...
+Dialogue: 0,0:13:50.84,0:13:52.48,Default,,0,0,0,,bill collector!
+Dialogue: 0,0:13:55.20,0:13:57.67,Default,,0,0,0,,That must be the diamond\Nstudded diamonds I ordered!
+Dialogue: 0,0:13:58.07,0:14:00.02,Default,,0,0,0,,Don't hurt the lobsters, Uncle Oswidge.
+Dialogue: 0,0:14:00.10,0:14:00.96,Default,,0,0,0,,Lobsters?
+Dialogue: 0,0:14:02.46,0:14:03.52,Default,,0,0,0,,Not the face.
+Dialogue: 0,0:14:03.69,0:14:04.90,Default,,0,0,0,,Give me my diamonds!
+Dialogue: 0,0:14:07.96,0:14:09.18,Default,,0,0,0,,Hey there...
+Dialogue: 0,0:14:09.26,0:14:09.80,Default,,0,0,0,,... guy.
+Dialogue: 0,0:14:09.93,0:14:11.79,Default,,0,0,0,,Hello, my name is Gagnar,
+Dialogue: 0,0:14:11.87,0:14:14.51,Default,,0,0,0,,the Bill Collector and\NI'm trying to find, uh...
+Dialogue: 0,0:14:15.05,0:14:16.03,Default,,0,0,0,,... Princess Candy.
+Dialogue: 0,0:14:16.19,0:14:18.09,Default,,0,0,0,,I need to talk to her about\Na convenient payment schedule.
+Dialogue: 0,0:14:18.22,0:14:19.55,Default,,0,0,0,,Uh... Princess who?
+Dialogue: 0,0:14:19.67,0:14:20.60,Default,,0,0,0,,Eh, never heard of her.
+Dialogue: 0,0:14:20.74,0:14:21.97,Default,,0,0,0,,Nope, no Princess here.
+Dialogue: 0,0:14:22.08,0:14:23.38,Default,,0,0,0,,And... no Candy.
+Dialogue: 0,0:14:23.58,0:14:25.44,Default,,0,0,0,,And... no, no Princess Candy.
+Dialogue: 0,0:14:25.51,0:14:27.10,Default,,0,0,0,,I'm almost done embroidering your robe.
+Dialogue: 0,0:14:27.37,0:14:30.47,Default,,0,0,0,,Do you want it to say "Princess"\Nor "Candy" or "Princess Candy?"
+Dialogue: 0,0:14:30.55,0:14:31.21,Default,,0,0,0,,Aah!
+Dialogue: 0,0:14:31.34,0:14:32.88,Default,,0,0,0,,Uh... buh-bye!
+Dialogue: 0,0:14:34.72,0:14:35.50,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:14:35.58,0:14:36.42,Default,,0,0,0,,I'm not here right now.
+Dialogue: 0,0:14:36.49,0:14:37.53,Default,,0,0,0,,Please leave me a message. Beep!
+Dialogue: 0,0:14:37.66,0:14:40.29,Default,,0,0,0,,Please answer the door\Nbefore I am forced to get ugly.
+Dialogue: 0,0:14:40.75,0:14:42.11,Default,,0,0,0,,He can get uglier?
+Dialogue: 0,0:14:43.60,0:14:47.73,Default,,0,0,0,,You wouldn't force a poor little\Ngirl like me to pay, would you?
+Dialogue: 0,0:14:47.85,0:14:50.13,Default,,0,0,0,,You ordered those items,\Nnow it's time to pay up.
+Dialogue: 0,0:14:50.29,0:14:52.45,Default,,0,0,0,,Stuffed animals don't grow on trees,\Nyou know.
+Dialogue: 0,0:14:55.02,0:14:58.70,Default,,0,0,0,,These things would be a dang sight\N easier to pick if they grew on trees.
+Dialogue: 0,0:14:59.78,0:15:01.08,Default,,0,0,0,,And if I don't pay?
+Dialogue: 0,0:15:01.20,0:15:04.24,Default,,0,0,0,,I'll crush you and your\Nwhole family and take your castle.
+Dialogue: 0,0:15:04.38,0:15:05.39,Default,,0,0,0,,Take our castle?
+Dialogue: 0,0:15:05.47,0:15:06.75,Default,,0,0,0,,How ya gonna do that?
+Dialogue: 0,0:15:10.19,0:15:11.17,Default,,0,0,0,,Jinkies.
+Dialogue: 0,0:15:11.51,0:15:12.46,Default,,0,0,0,,Aah!
+Dialogue: 0,0:15:12.87,0:15:13.66,Default,,0,0,0,,Who's this?
+Dialogue: 0,0:15:13.74,0:15:15.27,Default,,0,0,0,,Your new boyfriend?
+Dialogue: 0,0:15:15.39,0:15:16.52,Default,,0,0,0,,I have come to collect...
+Dialogue: 0,0:15:16.67,0:15:17.44,Default,,0,0,0,,... her debt.
+Dialogue: 0,0:15:17.52,0:15:19.53,Default,,0,0,0,,Or crush you all and take your castle.
+Dialogue: 0,0:15:19.79,0:15:21.16,Default,,0,0,0,,No problem.\NHow much does she owe?
+Dialogue: 0,0:15:21.24,0:15:22.21,Default,,0,0,0,,Three million drekels.
+Dialogue: 0,0:15:22.29,0:15:22.78,Default,,0,0,0,,Dupe!
+Dialogue: 0,0:15:22.87,0:15:25.36,Default,,0,0,0,,There has to be some\Nway we can work this out!
+Dialogue: 0,0:15:25.50,0:15:27.86,Default,,0,0,0,,Well... I guess you could collect someone
+Dialogue: 0,0:15:27.95,0:15:29.31,Default,,0,0,0,,else's three million drekel debt for me.
+Dialogue: 0,0:15:29.43,0:15:30.46,Default,,0,0,0,,Then I'd call it square.
+Dialogue: 0,0:15:30.59,0:15:32.05,Default,,0,0,0,,Who do we have to collect this debt from?
+Dialogue: 0,0:15:32.17,0:15:33.68,Default,,0,0,0,,Uh, a fellow by the name of...
+Dialogue: 0,0:15:33.84,0:15:37.01,Default,,0,0,0,,The Dark Lord Chuckles the Silly Piggy!
+Dialogue: 0,0:15:38.01,0:15:38.84,Default,,0,0,0,,Aah!
+Dialogue: 0,0:15:38.93,0:15:42.36,Default,,0,0,0,,Meanwhile, the Dark Lord plots\N his next evil undertaking.
+Dialogue: 0,0:15:42.43,0:15:43.77,Default,,0,0,0,,Evil, I say!
+Dialogue: 0,0:15:44.54,0:15:46.01,Default,,0,0,0,,More evil!
+Dialogue: 0,0:15:46.22,0:15:48.64,Default,,0,0,0,,Those curtains are...\N...just not evil enough!
+Dialogue: 0,0:15:50.78,0:15:53.74,Default,,0,0,0,,Mmm...\Nbetter... but will they match the tile?
+Dialogue: 0,0:15:53.86,0:15:55.63,Default,,0,0,0,,It won't work if they\Ndon't match the tile!
+Dialogue: 0,0:15:55.85,0:15:58.56,Default,,0,0,0,,Your Darkness, there are\Nsome bill collectors at the gate.
+Dialogue: 0,0:15:58.64,0:15:59.76,Default,,0,0,0,,Bill collectors?
+Dialogue: 0,0:15:59.89,0:16:01.09,Default,,0,0,0,,Tell them I said I'm not here!
+Dialogue: 0,0:16:01.16,0:16:02.17,Default,,0,0,0,,And I won't be back for three...
+Dialogue: 0,0:16:02.25,0:16:04.59,Default,,0,0,0,,no, nine...\Nno, no, no, three, no, nine, no, no...
+Dialogue: 0,0:16:04.71,0:16:06.29,Default,,0,0,0,,Nine thousand years
+Dialogue: 0,0:16:06.37,0:16:07.92,Default,,0,0,0,,We can wait. I brought a magazine.
+Dialogue: 0,0:16:08.00,0:16:08.80,Default,,0,0,0,,Look!
+Dialogue: 0,0:16:09.25,0:16:10.04,Default,,0,0,0,,Eep!
+Dialogue: 0,0:16:10.30,0:16:11.24,Default,,0,0,0,,Let's get him!
+Dialogue: 0,0:16:11.55,0:16:13.79,Default,,0,0,0,,Is it right to just storm in like this?
+Dialogue: 0,0:16:13.92,0:16:17.13,Default,,0,0,0,,Dave, we're Barbarians\Nand we're bill collectors!
+Dialogue: 0,0:16:17.20,0:16:19.33,Default,,0,0,0,,We can do whatever we want.
+Dialogue: 0,0:16:19.48,0:16:21.17,Default,,0,0,0,,Whatever we want? Yay!
+Dialogue: 0,0:16:21.70,0:16:22.94,Default,,0,0,0,,I want to be a cowboy!
+Dialogue: 0,0:16:23.07,0:16:23.89,Default,,0,0,0,,Yee-hah!
+Dialogue: 0,0:16:23.97,0:16:24.66,Default,,0,0,0,,Lovely.
+Dialogue: 0,0:16:24.74,0:16:28.40,Default,,0,0,0,,I'm strapped to someone\Nwith the IQ of a garden snail.
+Dialogue: 0,0:16:28.69,0:16:29.61,Default,,0,0,0,,Come on.
+Dialogue: 0,0:16:30.43,0:16:35.27,Default,,0,0,0,,And yea, our heroes do search the\Nfortress high and low for the Dark Lord.
+Dialogue: 0,0:16:38.17,0:16:39.65,Default,,0,0,0,,Nothing here but pie...
+Dialogue: 0,0:16:39.79,0:16:40.78,Default,,0,0,0,,Pie!
+Dialogue: 0,0:16:42.47,0:16:43.48,Default,,0,0,0,,Ow!
+Dialogue: 0,0:16:43.56,0:16:44.58,Default,,0,0,0,,I found him!
+Dialogue: 0,0:16:44.77,0:16:45.92,Default,,0,0,0,,And he's undercooked.
+Dialogue: 0,0:16:47.94,0:16:49.10,Default,,0,0,0,,Okay, deadbeat!
+Dialogue: 0,0:16:49.33,0:16:51.60,Default,,0,0,0,,Cough up those three million drekels!
+Dialogue: 0,0:16:52.07,0:16:53.21,Default,,0,0,0,,Never!
+Dialogue: 0,0:16:55.05,0:16:58.81,Default,,0,0,0,,Thus begins a monumental\Nbattle between good and evil!
+Dialogue: 0,0:16:58.99,0:17:02.56,Default,,0,0,0,,A battle so titanic it\Nwill be spoken of for centuries!
+Dialogue: 0,0:17:02.70,0:17:03.39,Default,,0,0,0,,A battle...
+Dialogue: 0,0:17:03.47,0:17:04.92,Default,,0,0,0,,... what is going on here?
+Dialogue: 0,0:17:05.83,0:17:08.22,Default,,0,0,0,,Chuckles just redid\Nhis kitchen floor and, uh...
+Dialogue: 0,0:17:08.34,0:17:12.53,Default,,0,0,0,,It, uh... it would just be such a shame\N to ruin this elegant Florentine tile.
+Dialogue: 0,0:17:12.65,0:17:16.16,Default,,0,0,0,,Fine, make the narrator look like a fool.\N Who cares?
+Dialogue: 0,0:17:16.29,0:17:17.71,Default,,0,0,0,,Oh, don't be that way.
+Dialogue: 0,0:17:18.01,0:17:19.16,Default,,0,0,0,,Florentine tile!
+Dialogue: 0,0:17:19.24,0:17:20.49,Default,,0,0,0,,Corinthian marble!
+Dialogue: 0,0:17:20.57,0:17:21.85,Default,,0,0,0,,Now we know why you're in debt.
+Dialogue: 0,0:17:21.97,0:17:23.24,Default,,0,0,0,,Hey, I can pay you.
+Dialogue: 0,0:17:23.32,0:17:26.14,Default,,0,0,0,,The Queen of the Mole People\Nowes me three million drekels!
+Dialogue: 0,0:17:26.23,0:17:28.17,Default,,0,0,0,,I just can't figure\Nout how to collect from her.
+Dialogue: 0,0:17:28.45,0:17:29.40,Default,,0,0,0,,I have an idea!
+Dialogue: 0,0:17:29.48,0:17:30.79,Default,,0,0,0,,Does it involve shopping?
+Dialogue: 0,0:17:30.87,0:17:31.38,Default,,0,0,0,,Yes.
+Dialogue: 0,0:17:31.47,0:17:32.07,Default,,0,0,0,,Next!
+Dialogue: 0,0:17:32.14,0:17:32.84,Default,,0,0,0,,I have an idea!
+Dialogue: 0,0:17:32.92,0:17:34.06,Default,,0,0,0,,Does it involve eating?
+Dialogue: 0,0:17:34.14,0:17:34.62,Default,,0,0,0,,Yes.
+Dialogue: 0,0:17:34.70,0:17:35.34,Default,,0,0,0,,Next!
+Dialogue: 0,0:17:36.07,0:17:38.20,Default,,0,0,0,,Does it involve licking your own nostrils?
+Dialogue: 0,0:17:38.91,0:17:39.97,Default,,0,0,0,,Next!
+Dialogue: 0,0:17:40.06,0:17:40.66,Default,,0,0,0,,Hey, I know!
+Dialogue: 0,0:17:40.84,0:17:42.19,Default,,0,0,0,,Let's team up with Chuckles!
+Dialogue: 0,0:17:42.34,0:17:44.99,Default,,0,0,0,,Ha-ha. You want me, a Dark Lord,
+Dialogue: 0,0:17:45.07,0:17:46.80,Default,,0,0,0,,to join up with you pathetic losers?
+Dialogue: 0,0:17:53.02,0:17:54.07,Default,,0,0,0,,Good idea.
+Dialogue: 0,0:17:57.09,0:18:00.64,Default,,0,0,0,,And so, our heroes join forces\Nwith Chuckles the Silly Piggy
+Dialogue: 0,0:18:00.81,0:18:02.32,Default,,0,0,0,,and set forth to visit...
+Dialogue: 0,0:18:03.20,0:18:05.73,Default,,0,0,0,,... the Queen of the Mole People!
+Dialogue: 0,0:18:06.26,0:18:07.46,Default,,0,0,0,,Man!
+Dialogue: 0,0:18:07.60,0:18:09.23,Default,,0,0,0,,This recipe is tough!
+Dialogue: 0,0:18:09.52,0:18:11.04,Default,,0,0,0,,I have potatoes and carrots...
+Dialogue: 0,0:18:11.31,0:18:12.19,Default,,0,0,0,,but where am I gonna find...
+Dialogue: 0,0:18:12.27,0:18:14.93,Default,,0,0,0,,... a barbarian hero, a Princess,
+Dialogue: 0,0:18:15.68,0:18:18.09,Default,,0,0,0,,a sorcerer, a dragon,
+Dialogue: 0,0:18:18.66,0:18:20.27,Default,,0,0,0,,twenty pounds of ham and a monkey?
+Dialogue: 0,0:18:26.10,0:18:29.32,Default,,0,0,0,,This looks like my lucky day.
+Dialogue: 0,0:18:29.85,0:18:31.26,Default,,0,0,0,,Good going, pinhead!
+Dialogue: 0,0:18:31.47,0:18:33.82,Default,,0,0,0,,Your dumb old shopping\Ngot us all into this mess!
+Dialogue: 0,0:18:33.98,0:18:36.58,Default,,0,0,0,,You're the ones who didn't stop me!\N This is your fault!
+Dialogue: 0,0:18:37.15,0:18:40.11,Default,,0,0,0,,Boil, you tasty upworlders! Boil!
+Dialogue: 0,0:18:41.78,0:18:43.75,Default,,0,0,0,,Um... I don't think you have the heat on.
+Dialogue: 0,0:18:46.32,0:18:48.34,Default,,0,0,0,,Oh, rats. Anybody got a match?
+Dialogue: 0,0:18:51.07,0:18:52.18,Default,,0,0,0,,Okay, deadbeat!
+Dialogue: 0,0:18:52.32,0:18:54.55,Default,,0,0,0,,Cough up those three million drekels!
+Dialogue: 0,0:18:54.63,0:18:57.36,Default,,0,0,0,,Um... there's a guy who\Nowes me three million drekels.
+Dialogue: 0,0:18:57.71,0:19:00.37,Default,,0,0,0,,If I could collect from him,\NI'd be able to pay you.
+Dialogue: 0,0:19:00.52,0:19:01.40,Default,,0,0,0,,I have an idea!
+Dialogue: 0,0:19:01.48,0:19:02.59,Default,,0,0,0,,Does it involve shopping?
+Dialogue: 0,0:19:02.67,0:19:03.21,Default,,0,0,0,,Yes.
+Dialogue: 0,0:19:03.29,0:19:04.99,Default,,0,0,0,,We've done this bit already!
+Dialogue: 0,0:19:05.07,0:19:07.65,Default,,0,0,0,,Hey, why don't we just skip to\Nthe part where we all agree to team up?
+Dialogue: 0,0:19:08.55,0:19:09.61,Default,,0,0,0,,Deal!
+Dialogue: 0,0:19:15.55,0:19:16.35,Default,,0,0,0,,That's the guy!
+Dialogue: 0,0:19:16.54,0:19:18.43,Default,,0,0,0,,He owes me three million drekels!
+Dialogue: 0,0:19:19.65,0:19:21.30,Default,,0,0,0,,I really should have seen this coming.
+Dialogue: 0,0:19:21.62,0:19:22.63,Default,,0,0,0,,Okay, deadbeat!
+Dialogue: 0,0:19:22.83,0:19:24.73,Default,,0,0,0,,Cough up those three million drekels!
+Dialogue: 0,0:19:24.87,0:19:26.09,Default,,0,0,0,,I can't pay her until...
+Dialogue: 0,0:19:26.18,0:19:27.22,Default,,0,0,0,,... you pay me!
+Dialogue: 0,0:19:27.30,0:19:29.66,Default,,0,0,0,,I can't pay you until...\N... he pays me!
+Dialogue: 0,0:19:29.95,0:19:30.78,Default,,0,0,0,,She's gotta...
+Dialogue: 0,0:19:30.86,0:19:32.02,Default,,0,0,0,,... pay me first!
+Dialogue: 0,0:19:32.33,0:19:35.57,Default,,0,0,0,,I distinctly recall that...\NNo, you owe me...
+Dialogue: 0,0:19:35.65,0:19:36.05,Default,,0,0,0,,wait a minute...
+Dialogue: 0,0:19:36.18,0:19:37.34,Default,,0,0,0,,No, no, no, no, no, no.
+Dialogue: 0,0:19:37.41,0:19:38.64,Default,,0,0,0,,I have an idea!
+Dialogue: 0,0:19:39.01,0:19:40.31,Default,,0,0,0,,Does it involve shopping?
+Dialogue: 0,0:19:40.53,0:19:43.03,Default,,0,0,0,,Surprisingly, no. Everybody...
+Dialogue: 0,0:19:43.22,0:19:44.78,Default,,0,0,0,,... put a sock in it!
+Dialogue: 0,0:19:45.23,0:19:47.75,Default,,0,0,0,,You! Write a check. Now!
+Dialogue: 0,0:19:48.31,0:19:49.20,Default,,0,0,0,,Give it to her.
+Dialogue: 0,0:19:50.09,0:19:51.74,Default,,0,0,0,,You give it to him.
+Dialogue: 0,0:19:52.73,0:19:54.53,Default,,0,0,0,,And you give it to me.
+Dialogue: 0,0:19:55.52,0:19:56.50,Default,,0,0,0,,Here you go.
+Dialogue: 0,0:19:57.70,0:19:58.56,Default,,0,0,0,,Are we all square?
+Dialogue: 0,0:19:58.64,0:19:59.33,Default,,0,0,0,,Works for me.
+Dialogue: 0,0:19:59.41,0:19:59.84,Default,,0,0,0,,Why not?
+Dialogue: 0,0:19:59.92,0:20:01.19,Default,,0,0,0,,Yeah, I guess.
+Dialogue: 0,0:20:01.63,0:20:03.45,Default,,0,0,0,,Great, let's go get banana splits!
+Dialogue: 0,0:20:06.17,0:20:10.25,Default,,0,0,0,,But... if... if he... she... they...
+Dialogue: 0,0:20:10.74,0:20:11.88,Default,,0,0,0,,Hold it!
+Dialogue: 0,0:20:11.96,0:20:14.10,Default,,0,0,0,,Somebody needs to explain\Nto me what just happened here!
+Dialogue: 0,0:20:14.27,0:20:16.07,Default,,0,0,0,,All we did was pass\Naround a piece of paper!
+Dialogue: 0,0:20:16.15,0:20:17.96,Default,,0,0,0,,Where did the money come from?\N Where did it go?
+Dialogue: 0,0:20:18.04,0:20:19.48,Default,,0,0,0,,And what about Chuckles?
+Dialogue: 0,0:20:19.66,0:20:22.84,Default,,0,0,0,,Will he ever find the perfect curtains?
+Dialogue: 0,0:20:24.29,0:20:26.89,Default,,0,0,0,,I think I can explain\Neverything... in song.
+Dialogue: 0,0:20:50.68,0:20:52.50,Default,,0,0,0,,Now I get it!
